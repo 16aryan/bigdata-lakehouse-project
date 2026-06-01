@@ -1,0 +1,13 @@
+# Ignore the Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Ignore data directories
+data/
+*.parquet
+*.csv
+
+# Ignore downloaded JAR files
+*.jar
+jars/
