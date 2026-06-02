@@ -10,7 +10,9 @@ services:
       MINIO_ROOT_PASSWORD: minioadmin
     command: server /data --console-address ":9001"
     volumes:
-      - minio_data:/data
+      - minio_data:/data  # This maps the volume to the container
 
 volumes:
-  minio_data:
+  minio_data: # Define the volume here at the top level
+
+
